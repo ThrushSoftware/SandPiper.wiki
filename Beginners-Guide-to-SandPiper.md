@@ -4,8 +4,10 @@ SandPiper works by having the Header class which is used to create protocols tha
 
 After you have declared headers, you will need to add the code each header will call when it has been received by the client. This is called the Header's callback.
 
-`private static void message_Received(object[] args)'
-'{'
-'    string message = ((Holder<string>)args[0]).Item;'
-'    Console.WriteLine("Received a message of {0}", message);'
-'}`
+```
+private static void message_Received(object[] args)
+{
+    string message = ((Holder<string>)args[0]).Item;
+    Console.WriteLine("Received a message of {0}", message);
+}
+```
