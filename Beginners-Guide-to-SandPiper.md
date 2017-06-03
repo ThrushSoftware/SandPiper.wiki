@@ -24,4 +24,4 @@ monitor.RegisterHeader(messageHeader);
 monitor.Start();
 ```
 To close it's connection, you simply need to write `monitor.Stop();`
-And that's it!
+And that's it for the client side!
