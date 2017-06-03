@@ -9,4 +9,5 @@ private static void message_Received(object[] args)
 {
     string message = ((Holder<string>)args[0]).Item;
     Console.WriteLine("Received a message of {0}", message);
-}```
+}
+```
